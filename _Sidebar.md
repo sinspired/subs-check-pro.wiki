@@ -9,6 +9,7 @@
 - 📗 [通知渠道（Apprise）](Notifications)
 - 🚦 [系统与 GitHub 代理](System-Proxy)
 - 💾 [保存方法](Storage)
+- 📱 [安卓手机 CLI（Termux）运行](android)
 
 ## 🌍 域名相关
 
