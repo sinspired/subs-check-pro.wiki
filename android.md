@@ -1,16 +1,18 @@
 # 📱 安卓手机运行 Subs-Check-Pro 教程
 
+⚠️ Android 手机 APP 已发布，请至 [Subs Free](https://github.com/sinspired/subs-free) 下载使用
+
 > 使用 Termux
 
 ## 前置条件
 
-- 确保网络连接正常  
-- 建议使用 Android 7.0 及以上系统  
-- 你有一定的技术/折腾能力，小白误入  
+- 确保网络连接正常
+- 建议使用 Android 7.0 及以上系统
+- 你有一定的技术/折腾能力，小白误入
 
 ## ⚠️ 注意
-- **v2 内核**需要安装并配置 `nodejs`  
-- **v3 内核**无需安装 `nodejs`，更轻量  
+- **v2 内核**需要安装并配置 `nodejs`
+- **v3 内核**无需安装 `nodejs`，更轻量
 
 ## 安装依赖
 
@@ -78,7 +80,7 @@ source ~/.bashrc
 
 ## 常见问题
 
-1. **证书错误** → 确保已正确设置 `SSL_CERT_FILE`  
-2. **权限不足** → 执行 `chmod 755 subs-check-pro`  
-3. **DNS 问题** → 修改 `/etc/resolv.conf`  
-4. **v2 内核找不到 node** → 确保已正确设置 `NODEBIN_PATH`  
+1. **证书错误** → 确保已正确设置 `SSL_CERT_FILE`
+2. **权限不足** → 执行 `chmod 755 subs-check-pro`
+3. **DNS 问题** → 修改 `/etc/resolv.conf`
+4. **v2 内核找不到 node** → 确保已正确设置 `NODEBIN_PATH`
